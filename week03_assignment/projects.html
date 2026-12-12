@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A collection of Allaine's computer science projects, their descriptions, tools used, and progress.">
+    <title>Projects | Allaine's Portfolio</title>
+</head>
+<body>
+    <header>
+        <h1>Allaine's Portfolio</h1>
+        <nav aria-label="Main Navigation">
+            <a href="index.html">Welcome</a> &nbsp;<strong>|</strong>&nbsp;
+            <a href="index.html#about">About Me</a> &nbsp;<strong>|</strong>&nbsp;
+            <a href="projects.html" aria-current="page">Projects</a> &nbsp;<strong>|</strong>&nbsp;
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects</h2>
+
+            <p>
+                A collection of my CS related projects and their progress.
+            </p>
+
+            <table border="1">
+                <caption><strong>My Computer Science Projects, Grouped by Category</strong></caption>
+
+                <thead>
+                    <tr>
+                        <th rowspan="2" scope="col">Category</th>
+                        <th rowspan="2" scope="col">Project Name</th>
+                        <th colspan="2" scope="colgroup">Details</th>
+                        <th rowspan="2" scope="col">Status</th>
+                    </tr>
+                    <tr>
+                        <th scope="col">Description</th>
+                        <th scope="col">Tools Used</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th rowspan="2" scope="rowgroup">Web Development</th>
+                        <th scope="row">Shelf Check</th>
+                        <td>
+                            A full-stack web app that works as a personal reading diary.
+                            Users can log the books they have finished and submit reviews.
+                            It runs on a local WAMP server that handles user authentication
+                            and SQL CRUD operations.
+                        </td>
+                        <td>
+                            <ul>
+                                <li>PHP</li>
+                                <li>MySQL</li>
+                                <li>Apache (WAMP)</li>
+                                <li>HTML and CSS</li>
+                            </ul>
+                        </td>
+                        <td>Completed</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Support Ticketing System for SCTC</th>
+                        <td>
+                            A ticketing system for SCTC, and my first project with a real
+                            client. Tickets are sorted on a Kanban board and listed by
+                            priority, with role-based access control (RBAC) deciding what
+                            each user can do.
+                        </td>
+                        <td>
+                            <ul>
+                                <li>React, TypeScript and Vite</li>
+                                <li>Tailwind CSS and shadcn/ui</li>
+                                <li>FastAPI</li>
+                                <li>SQLAlchemy</li>
+                                <li>JWT authentication</li>
+                                <li>MySQL</li>
+                            </ul>
+                        </td>
+                        <td>In progress</td>
+                    </tr>
+                </tbody>
+
+                <tbody>
+                    <tr>
+                        <th rowspan="2" scope="rowgroup">Machine Learning &amp; Algorithms</th>
+                        <th scope="row">Image Classification: NU Uniform or Not?</th>
+                        <td>
+                            A model and desktop app that tells whether the person in an
+                            uploaded photo is wearing the NU uniform. It uses classical
+                            supervised learning for binary image classification, with raw
+                            pixel features fed to KNN and Logistic Regression.
+                        </td>
+                        <td>
+                            <ul>
+                                <li>Python</li>
+                                <li>OpenCV</li>
+                                <li>NumPy</li>
+                                <li>scikit-learn</li>
+                                <li>Tkinter</li>
+                            </ul>
+                        </td>
+                        <td>Completed</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Data Sampling &amp; Sorting Prototype</th>
+                        <td>
+                            An algorithmic prototype that uses the Fisher-Yates shuffle for
+                            randomized data selection and Timsort for efficient sorting.
+                            Custom filtering logic lets users set conditions for stratified
+                            and randomized sampling on their own datasets.
+                        </td>
+                        <td>
+                            <ul>
+                                <li>Fisher-Yates shuffle</li>
+                                <li>Timsort</li>
+                            </ul>
+                        </td>
+                        <td>Completed</td>
+                    </tr>
+                </tbody>
+
+                <tbody>
+                    <tr>
+                        <th scope="rowgroup">UI/UX Design</th>
+                        <th scope="row">Pathfinder: Transit &amp; Navigation Prototype</th>
+                        <td>
+                            An interactive, high-fidelity UI/UX prototype for a Philippine
+                            public transit navigation app, similar to Sakay.ph. Its routing
+                            concepts cover local options like jeepneys, trains, and tricycles
+                            for commuter planning.
+                        </td>
+                        <td>
+                            <ul>
+                                <li>Figma</li>
+                            </ul>
+                        </td>
+                        <td>Completed</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <th colspan="4" scope="row">Total projects</th>
+                        <td>5</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <br>
+    </main>
+
+    <footer>
+        <nav aria-label="Main Navigation">
+            <a href="index.html">Welcome</a> &nbsp;<strong>|</strong>&nbsp;
+            <a href="index.html#about">About Me</a> &nbsp;<strong>|</strong>&nbsp;
+            <a href="projects.html">Projects</a> &nbsp;<strong>|</strong>&nbsp;
+            <a href="contact.html">Contact</a>
+        </nav>
+        <p>&copy; 2026 Allaine's Portfolio. Computer Science &amp; Software Projects.</p>
+    </footer>
+</body>
+</html>
