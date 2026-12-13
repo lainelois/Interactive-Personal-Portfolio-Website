@@ -1,0 +1,66 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Funnel Sans', Arial, sans-serif;
+    line-height: 1.6;
+    color: #1f2a1a;
+    background-color: #fffdce;
+}
+
+h1 {
+    font-family: 'Pixelify Sans', Arial, sans-serif;
+}
+
+h2, h3, h4 {
+    font-family: 'Funnel Display', Arial, sans-serif;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: #b0245f;
+}
+
+a:hover,
+a:focus {
+    color: #7a1a42;
+}
+
+.site-header {
+    background-color: #98c264;
+    padding: 1rem;
+    border-bottom: 4px solid #f075ae;
+}
+
+.site-header h1 {
+    margin: 0 0 0.5rem;
+}
+
+.site-nav a {
+    color: #1f2a1a;
+    font-weight: bold;
+    margin-right: 1rem;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+    background-color: #f075ae;
+    color: #1f2a1a;
+}
+
+.site-footer {
+    background-color: #1f3d1a;
+    color: #fffdce;
+    padding: 1rem;
+    text-align: center;
+}
+
+.site-footer a {
+    color: #fffdce;
+}
