@@ -11,12 +11,12 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <header>
+    <header class="site-header">
         <h1>Allaine's Portfolio</h1>
-        <nav aria-label="Main Navigation">
-            <a href="index.html">Welcome</a> &nbsp;<strong>|</strong>&nbsp;
-            <a href="index.html#about">About Me</a> &nbsp;<strong>|</strong>&nbsp;
-            <a href="projects.html" aria-current="page">Projects</a> &nbsp;<strong>|</strong>&nbsp;
+        <nav class="site-nav" aria-label="Main Navigation">
+            <a href="index.html">Welcome</a> 
+            <a href="index.html#about">About Me</a> 
+            <a href="projects.html" aria-current="page">Projects</a> 
             <a href="contact.html">Contact</a>
         </nav>
     </header>
@@ -30,23 +30,29 @@
                 A collection of my CS related projects and their progress.
             </p>
 
-            <table>
+            <div class="filter-bar" role="group" aria-label="Filter projects by category">
+                <button type="button" class="btn filter-btn" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" class="btn filter-btn" data-filter="web" aria-pressed="false">Web Development</button>
+                <button type="button" class="btn filter-btn" data-filter="ml" aria-pressed="false">Machine Learning &amp; Algorithms</button>
+                <button type="button" class="btn filter-btn" data-filter="uiux" aria-pressed="false">UI/UX Design</button>
+            </div>
+<p id="filter-status" role="status"></p>
+
+            <div class="table-wrap">
+            <table class="data-table">
                 <caption><strong>My Computer Science Projects, Grouped by Category</strong></caption>
 
                 <thead>
                     <tr>
-                        <th rowspan="2" scope="col">Category</th>
-                        <th rowspan="2" scope="col">Project Name</th>
-                        <th colspan="2" scope="colgroup">Details</th>
-                        <th rowspan="2" scope="col">Status</th>
-                    </tr>
-                    <tr>
+                        <th scope="col">Category</th>
+                        <th scope="col">Project Name</th>
                         <th scope="col">Description</th>
                         <th scope="col">Tools Used</th>
-                    </tr>
-                </thead>
+                        <th scope="col">Status</th>
+                     </tr>
+</thead>
 
-                <tbody>
+                <tbody data-category="web">
                     <tr>
                         <th rowspan="2" scope="rowgroup">Web Development</th>
                         <th scope="row">Shelf Check</th>
@@ -88,7 +94,7 @@
                     </tr>
                 </tbody>
 
-                <tbody>
+                <tbody data-category="ml">
                     <tr>
                         <th rowspan="2" scope="rowgroup">Machine Learning &amp; Algorithms</th>
                         <th scope="row">Image Classification: NU Uniform or Not?</th>
@@ -127,7 +133,7 @@
                     </tr>
                 </tbody>
 
-                <tbody>
+                <tbody data-category="uiux">
                     <tr>
                         <th scope="rowgroup">UI/UX Design</th>
                         <th scope="row">Pathfinder: Transit &amp; Navigation Prototype</th>
@@ -149,19 +155,19 @@
                 <tfoot>
                     <tr>
                         <th colspan="4" scope="row">Total projects</th>
-                        <td>5</td>
+                        <td id="project-count">5</td>
                     </tr>
                 </tfoot>
             </table>
+            </div>
         </section>
-        <br>
     </main>
 
-    <footer>
-        <nav aria-label="Footer Navigation">
-            <a href="index.html">Welcome</a> &nbsp;<strong>|</strong>&nbsp;
-            <a href="index.html#about">About Me</a> &nbsp;<strong>|</strong>&nbsp;
-            <a href="projects.html">Projects</a> &nbsp;<strong>|</strong>&nbsp;
+    <footer class="site-footer">
+        <nav class="site-nav" aria-label="Footer Navigation">
+            <a href="index.html">Welcome</a> 
+            <a href="index.html#about">About Me</a> 
+            <a href="projects.html">Projects</a> 
             <a href="contact.html">Contact</a>
         </nav>
         <p>&copy; 2026 Allaine's Portfolio. Computer Science &amp; Software Projects.</p>

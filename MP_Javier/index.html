@@ -11,12 +11,12 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <header>
+    <header class="site-header">
         <h1>Allaine's Portfolio</h1>
-        <nav aria-label="Main Navigation">
-            <a href="index.html">Welcome</a> &nbsp;<strong>|</strong>&nbsp;
-            <a href="index.html#about">About Me</a> &nbsp;<strong>|</strong>&nbsp;
-            <a href="projects.html">Projects</a> &nbsp;<strong>|</strong>&nbsp;
+        <nav class="site-nav" aria-label="Main Navigation">
+            <a href="index.html">Welcome</a> 
+            <a href="index.html#about">About Me</a> 
+            <a href="projects.html">Projects</a> 
             <a href="contact.html">Contact</a>
         </nav>
     </header>
@@ -26,9 +26,10 @@
         <section id="welcome" aria-labelledby="welcome-heading">
             <h2 id="welcome-heading">Welcome to my portfolio!</h2>
 
-            <img src="images/welcome-banner.svg"
-         alt="Welcome banner reading 'Welcome to my CS Portfolio: projects I have built and am still working on' on a blue and teal background"
-         width="900" height="225">
+            <img class="banner"
+                src="images/welcome-banner.png"
+                alt="Banner reading 'Allaine's Personal CS Portfolio: Where all my computer science related projects are' on a green and pink background inside a stamp-style frame"
+                width="1600" height="800">
             <p>
                 Hello and welcome to my site! This is my CS portfolio where I
                 showcase the skills and projects I have that are CS related.
@@ -58,81 +59,98 @@
         <section id="about" aria-labelledby="about-heading">
             <h2 id="about-heading">About Me</h2>
 
-            <figure>
-                <img src="images/profile.jpg"
-                     alt="Profile photo of Allaine Lois S. Javier"
-                     width="100" height="100">
-                <figcaption>Profile Photo</figcaption>
-            </figure>
+           <div class="id-card">
+    <p class="id-banner">Computer Science Portfolio ID</p>
 
-            <dl>
-                <dt><strong>Name:</strong></dt>
-                <dd>Allaine Lois S. Javier</dd>
+    <div class="id-body">
+        <img class="id-photo" src="images/profile.jpg"
+             alt="Profile photo of Allaine Lois S. Javier"
+             width="100" height="100">
 
-                <dt><strong>Birthdate:</strong></dt>
+        <dl class="id-details">
+            <div class="id-row">
+                <dt>Name</dt>
+                <dd class="id-name">Allaine Lois S. Javier</dd>
+            </div>
+            <div class="id-row">
+                <dt>Birthdate</dt>
                 <dd>May 15, 2005</dd>
+            </div>
+            <div class="id-row">
+                <dt>Location</dt>
+                <dd>Taytay, Rizal, Philippines</dd>
+            </div>
+            <div class="id-row">
+                <dt>Education</dt>
+                <dd><span class="id-period">2025-Present</span> Bachelor of Science in Computer Science, National University East Ortigas</dd>
+                <dd><span class="id-period">2023-2025</span> Bachelor of Science in Computer Science, University of Santo Tomas</dd>
+            </div>
+        </dl>
+    </div>
+</div>
 
-                <dt><strong>Location:</strong></dt>
-                <dd>Quezon City, Philippines</dd>
-
-                <dt><strong>Education:</strong></dt>
-                <dd><u>2025-Present:</u> Bachelor of Science in Computer Science, National University East Ortigas</dd>
-                <dd><u>2023-2025:</u> Bachelor of Science in Computer Science, University of Santo Tomas</dd>
-            </dl>
-
-            <p>
-                <em>I am currently a 3rd year Computer Science student. I enjoy videogames,
-                cats, and anime.</em>
-            </p>
+<p class="about-quote">
+    "No matter how many mistakes you make or how slow you progress, you are still way ahead of everyone who isn’t trying."
+</p>
 
             <article>
-                <h2>List of Technical Skills</h2>
+    <h2>List of Technical Skills</h2>
 
-                <h3>Languages</h3>
-                <ul>
-                    <li>Python</li>
-                    <li>Java</li>
-                    <li>PHP</li>
-                    <li>SQL</li>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>TypeScript</li>
-                </ul>
+    <div class="skills-grid">
+        <div class="skill-card">
+            <h3>Languages</h3>
+            <ul>
+                <li>Python</li>
+                <li>Java</li>
+                <li>PHP</li>
+                <li>SQL</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>TypeScript</li>
+            </ul>
+        </div>
 
-                <h3>Web &amp; Database</h3>
-                <ul>
-                    <li>React and Vite</li>
-                    <li>Tailwind CSS</li>
-                    <li>WAMP and Apache</li>
-                    <li>FastAPI</li>
-                    <li>JWT Authentication</li>
-                    <li>MySQL / Relational Databases</li>
-                </ul>
+        <div class="skill-card">
+            <h3>Web &amp; Database</h3>
+            <ul>
+                <li>React and Vite</li>
+                <li>Tailwind CSS</li>
+                <li>WAMP and Apache</li>
+                <li>FastAPI</li>
+                <li>JWT Authentication</li>
+                <li>MySQL / Relational Databases</li>
+            </ul>
+        </div>
 
-                <h3>Machine Learning &amp; Image Processing</h3>
-                <ul>
-                    <li>OpenCV</li>
-                    <li>NumPy</li>
-                    <li>scikit-learn (KNN, Logistic Regression)</li>
-                    <li>Supervised learning and image classification</li>
-                </ul>
+        <div class="skill-card">
+            <h3>Machine Learning &amp; Image Processing</h3>
+            <ul>
+                <li>OpenCV</li>
+                <li>NumPy</li>
+                <li>scikit-learn (KNN, Logistic Regression)</li>
+                <li>Supervised learning and image classification</li>
+            </ul>
+        </div>
 
-                <h3>UI/UX &amp; Tools</h3>
-                <ul>
-                    <li>Figma</li>
-                    <li>VS Code</li>
-                    <li>Git</li>
-                </ul>
-            </article>
+        <div class="skill-card">
+            <h3>UI/UX &amp; Tools</h3>
+            <ul>
+                <li>Figma</li>
+                <li>VS Code</li>
+                <li>Git</li>
+            </ul>
+        </div>
+    </div>
+</article>
         </section>
 
     </main>
 
-    <footer>
-        <nav aria-label="Footer Navigation">
-            <a href="index.html">Welcome</a> &nbsp;<strong>|</strong>&nbsp;
-            <a href="index.html#about">About Me</a> &nbsp;<strong>|</strong>&nbsp;
-            <a href="projects.html">Projects</a> &nbsp;<strong>|</strong>&nbsp;
+    <footer class="site-footer">
+        <nav class="site-nav" aria-label="Footer Navigation">
+            <a href="index.html">Welcome</a> 
+            <a href="index.html#about">About Me</a> 
+            <a href="projects.html">Projects</a> 
             <a href="contact.html">Contact</a>
         </nav>
         <p>&copy; 2026 Allaine's Portfolio. Computer Science &amp; Software Projects.</p>
